@@ -1,4 +1,4 @@
 General wiki for Parla development and design documentation. 
 
-TODO: Link to core CS document if it is okay to list on a public repo. Otherwise maybe make this private to ut-parla. 
+Link to [Core CS Document](https://docs.google.com/document/d/19TUWBNIoarGaWFDpDA7L94yLvS0zuyVME_AAczBLq2M/edit)
 
